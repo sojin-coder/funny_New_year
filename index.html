@@ -6,14 +6,37 @@
     <title>អបអរសាទរឆ្នាំថ្មី ២០២៧ 🎆</title>
     <link rel="stylesheet" href="style.css" />
   </head>
- 
+
   <body>
     <canvas id="fireworks"></canvas>
 
+    <!-- ផ្ទាំងមុនចូល (Modal) -->
+    <div id="welcomeModal" class="modal-backdrop">
+      <div class="modal-card">
+        <h2>✨ ស្វាគមន៍ឆ្នាំថ្មី ២០២៧</h2>
+        <p>បំពេញឈ្មោះលេងៗដើម្បីទទួលទំនាយឆ្នាំថ្មី (ឬចុចចូលមើលផ្ទាល់ក៏បាន)</p>
+        <input
+          id="userNameInput"
+          class="name-input"
+          type="text"
+          maxlength="24"
+          placeholder="ឧទាហរណ៍៖ សុខា / Dara..."
+        />
+        <div class="btn-group">
+          <button id="enterSiteBtn" class="btn">🚀 ចូលមើល Countdown</button>
+          <button id="enterPreviewBtn" class="btn btn-ghost">👁️ ចូលមើល Preview</button>
+        </div>
+        <p class="modal-note">
+          សូមទោសបើមានការលើសលួសលើពាក្យ<br />
+          ខ្ញុំបង្កើតមកគ្រាន់តែកំសាន្តទេ<br />
+          អគុណ
+        </p>
+      </div>
+    </div>
+
     <main class="hero">
-      <h1 class="title">
-        អបអរសាទរ<span class="highlight">ឆ្នាំថ្មី ២០២៧</span>
-      </h1>
+      <p id="greetingText" class="greeting hidden"></p>
+      <h1 class="title">អបអរសាទរ<span class="highlight">ឆ្នាំថ្មី ២០២៧</span></h1>
       <p class="subtitle">Happy New Year 2027 🎉</p>
 
       <!-- បង្ហាញមុនពេលឆ្លងឆ្នាំ -->
@@ -23,18 +46,14 @@
           <div class="box"><span id="days">00</span><small>ថ្ងៃ</small></div>
           <div class="box"><span id="hours">00</span><small>ម៉ោង</small></div>
           <div class="box"><span id="minutes">00</span><small>នាទី</small></div>
-          <div class="box">
-            <span id="seconds">00</span><small>វិនាទី</small>
-          </div>
+          <div class="box"><span id="seconds">00</span><small>វិនាទី</small></div>
         </div>
-        <br>
         <div class="btn-group">
           <button id="previewBtn" class="btn btn-ghost">👁️ មើលមុនកំណត់</button>
+          <button id="editNameBtn" class="btn btn-ghost">✏️ កែឈ្មោះ / ផ្ទាំងចូល</button>
         </div>
-        <br>
         <p class="hint">
           🔒 កាំជ្រួចពិតនឹងផ្ទុះដោយស្វ័យប្រវត្តិ ពេលដល់ម៉ោងឆ្លងឆ្នាំ
-          (អាចចុចមើលមុនកំណត់បាន)
         </p>
       </div>
 
@@ -51,23 +70,18 @@
 
         <div class="btn-group">
           <button id="celebrateBtn" class="btn">🎆 បាញ់កាំជ្រួច</button>
-          <button id="funnyBtn" class="btn btn-secondary">
-            🔮 ចុចទាយឆ្នាំ ២០២៧
-          </button>
-          <button id="backBtn" class="btn btn-ghost hidden">
-            ↩️ ត្រឡប់ទៅ Countdown
-          </button>
+          <button id="funnyBtn" class="btn btn-secondary">🔮 ចុចទាយឆ្នាំ ២០២៧</button>
+          <button id="backBtn" class="btn btn-ghost hidden">↩️ ត្រឡប់ទៅ Countdown</button>
         </div>
       </div>
 
       <p class="wish">
         សូមជូនពរអ្នក និងគ្រួសារ សុភមង្គល សុខភាព និងជោគជ័យគ្រប់ពេល! 🙏
       </p>
-      <br><br>
+
       <p>Create By : និស្សិតអាយធី(Raksa)</p>
     </main>
-s
+
     <script src="script.js"></script>
-    
   </body>
 </html>
